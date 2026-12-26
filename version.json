@@ -1,0 +1,50 @@
+{
+  "codigo": 28,
+  "version": "0.19.0",
+  "notas": [
+    "Los rivales se adaptan a ti: si te cuesta, aflojan; si ganas, se espabilan",
+    "En tus primeras partidas, unas flechas te dicen qué lata coger y a dónde llevarla",
+    "Cuando un animal se une a ti, lo estrenas con un toque"
+  ],
+  "fecha": "2026-12-26",
+  "tamReal": 152490675,
+  "sha256Real": "e20c6eb162f39c1c2ed17186140d3bc8a8f2a5cedbd58ec1238ca64d53b711e6",
+  "trozos": [
+    {
+      "archivo": "bronca-0.19.0.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.19.0.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.19.0.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.19.0.apk.4",
+      "tam": 1495731
+    }
+  ],
+  "parches": [
+    {
+      "de": 27,
+      "tamDe": 152484739,
+      "archivo": "bronca-27-28.parche",
+      "tam": 10274661
+    },
+    {
+      "de": 26,
+      "tamDe": 150236169,
+      "archivo": "bronca-26-28.parche",
+      "tam": 15040241
+    },
+    {
+      "de": 23,
+      "tamDe": 150206805,
+      "archivo": "bronca-23-28.parche",
+      "tam": 15167501
+    }
+  ]
+}
