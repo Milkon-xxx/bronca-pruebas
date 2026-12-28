@@ -1,0 +1,48 @@
+{
+  "codigo": 43,
+  "version": "0.31.0",
+  "notas": [
+    "Antes de cada partida, los animales salen mucho más grandes y se te ve siempre",
+    "Al marcar un gol, el campo ya no se oscurece aunque estés tumbado",
+    "La Barredora: ya no sale nadie cortado en la presentación"
+  ],
+  "fecha": "2026-12-28",
+  "tamReal": 236930928,
+  "sha256Real": "cc83b4e62aabcb997b0043552a6a2fffd2d9bc57116e02bd39d0c88633303927",
+  "trozos": [
+    {
+      "archivo": "bronca-0.31.0.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.31.0.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.31.0.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.31.0.apk.4",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bronca-0.31.0.apk.5",
+      "tam": 35604336
+    }
+  ],
+  "parches": [
+    {
+      "de": 42,
+      "tamDe": 236355034,
+      "archivo": "bronca-42-43.parche",
+      "tam": 23329027
+    },
+    {
+      "de": 41,
+      "tamDe": 236269330,
+      "archivo": "bronca-41-43.parche",
+      "tam": 23676409
+    }
+  ]
+}
